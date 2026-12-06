@@ -199,6 +199,15 @@ class Card {
           opacity: 1;
         }
       }
+      @keyframes pieSpinAnimation {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      svg[data-testid="pie"] {
+        transform-origin: 150px 100px;
+        animation: pieSpinAnimation 20s linear infinite;
+      }
     `;
   };
 
